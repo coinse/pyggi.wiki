@@ -1,0 +1,1 @@
+![piggy logo](https://github.com/coinse/pyggi/raw/master/images/pyggi_logo.png)
